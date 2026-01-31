@@ -1,0 +1,41 @@
+.cardModal {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: #F3F3F3;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.text {
+  padding: 23.8px 0 0 64px;
+  flex: 1;
+  font-size: 14px;
+
+  h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+}
+
+.image {
+  width: 441px;
+  height: 376px;
+  height: auto;
+  margin-right: 40px;
+  border-radius: 12px;
+  object-fit: cover;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}

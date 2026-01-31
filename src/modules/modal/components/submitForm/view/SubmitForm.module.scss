@@ -1,0 +1,70 @@
+.submitContainer {
+  width: 523px;
+  height: 484px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 39px 71px 40px;
+
+  .modalHeading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 13px;
+    margin-bottom: 31px;
+  }
+
+  .formFields {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 21px;
+    margin-bottom: 36px;
+  }
+  .formGroup {
+    position: relative;
+    input {
+      width: 444px !important;
+      height: 37px !important;
+      border-radius: 7.5px;
+      border: 1px solid rgba(0, 0, 0, 0.500);
+      padding: 10px 13px;
+
+      &:hover {
+        border-color: var(--hover-blue);
+      }
+      &:active {
+        border-color: var(--focused-blue);
+      }
+      &:focus {
+        border-color: var(--focused-blue);
+      }
+    }
+    .errorMessage {
+      position: absolute;
+      color: red;
+      font-size: 12px;
+    }
+  }
+
+  .formActions {
+    button {
+      width: 444px;
+      border-radius: 12px;
+    }
+  }
+  .fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+}

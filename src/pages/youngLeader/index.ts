@@ -1,0 +1,1 @@
+export { YoungLeader } from './view/YoungLeader';

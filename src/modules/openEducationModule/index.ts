@@ -1,0 +1,1 @@
+export { OpenEducationModule } from './view/OpenEducation';

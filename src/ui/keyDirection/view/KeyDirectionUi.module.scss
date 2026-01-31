@@ -1,0 +1,22 @@
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  .card {
+    h6, p {
+      color: white;
+    }
+    button p {
+      color: black;
+    }
+  }
+}
+.direction {
+  padding: 40px 0px;
+}
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+

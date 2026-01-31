@@ -1,0 +1,125 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  // padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: none;
+  text-decoration: none;
+}
+
+.primary {
+  width: 360px;
+  height: 42px;
+  background-color: var(--main-blue);
+  border-radius: 8px;
+
+  &:hover {
+    background-color: var(--hover-blue);
+  }
+  &:focus {
+    background-color: var(--focused-blue);
+  }
+  &:active {
+    background-color: var(--pressed-blue);
+  }
+
+  @media (max-width: 780px) {
+    width: 297px;
+  }
+}
+
+.corrupBtn {
+  width: 300px;
+  height: 50px;
+  background-color: var(--main-blue);
+  border-radius: 12px;
+  &:hover {
+    background-color: var(--hover-blue);
+  }
+  &:focus {
+    background-color: var(--focused-blue);
+  }
+  &:active {
+    background-color: var(--pressed-blue);
+  }
+}
+
+.greyButton {
+  background-color: #F5F5F5;
+  width: 360px;
+  height: 42px;
+  border-radius: 10px;
+  color: #000000;
+}
+.heroButton {
+  width: 173px;
+  height: 42px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 8px;
+
+  @media (max-width: 1024px) {
+    width: 190px;
+  }
+  @media (max-width: 767px) {
+    width: 280px;
+    height: 36px;
+  }
+}
+.heroButtonWhite {
+  @extend .heroButton;
+  background-color: white;
+}
+
+.whiteLarge {
+  width: 360px;
+  height: 42px;
+  background-color: white;
+  color: #3D3D3D;
+  border-radius: 8px;
+
+  @media (max-width: 1024px) {
+    width: 289px;
+  }
+}
+
+.expertButtonActive {
+  width: 272px;
+  height: 42px;
+  border-radius: 12px;
+  background-color: var(--main-blue);
+  color: white;
+  &:hover {
+    background-color: var(--hover-blue);
+    transition: 0.3s ease;
+  }
+  &:active {
+    background-color: var(--pressed-blue)
+  }
+
+  @media (max-width: 1024px) {
+    width: 260px;
+  }
+  @media (max-width: 1024px) {
+    width: 278px;
+  }
+}
+.expertButtonDis {
+  @extend .expertButtonActive;
+  background-color: var(--white);
+  border: 1px solid var(--main-blue);
+}
+.newsButton {
+  width: 174px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: var(--news-button-bgc);
+  color: #3467F5;
+}
+.newsButtonActive {
+  @extend .newsButton;
+  background-color: #0E72E7;
+  color: white;
+}

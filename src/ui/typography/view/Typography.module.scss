@@ -1,0 +1,181 @@
+
+.text {
+   margin: 0;
+   line-height: normal;
+}
+
+// Desktop
+.h1 {
+   font-size: 34px;
+}
+.h2 {
+   font-size: 32px;
+}
+.h3 {
+   font-size: 30px; //24//24
+}
+.h4 { 
+   font-size: 28px;
+}
+.h5 { 
+   font-size: 24px; //20//17.39
+}
+.h6 { 
+   font-size: 20px; //20//20
+}
+.body1 {            //18//16//20  
+   font-size: 18px; //14//
+}
+.body2 {            //12
+   font-size: 16px; //16//13.91
+}
+.body3 {
+   font-size: 14px;
+}
+.body4 {
+   font-size: 12px;
+}
+.body5 {
+   font-size: 22px;
+}
+
+//Weight
+.light {
+   font-weight: 300;
+}
+.regular {
+   font-weight: 400;
+}
+.medium {
+   font-weight: 500;
+}
+.semibold {
+   font-weight: 600;
+}
+.bold {
+   font-weight: 700;
+}
+
+//LineHeight
+.lineL {
+   line-height: 1.4;
+}
+.lineXl {
+   line-height: 1.6;
+}
+.lineM {
+   line-height: 32px;
+}
+
+//color
+.white {
+   color: var(--white);
+}
+.black {
+   color: var(--black);
+}
+.gray {
+   color: var(--gray);
+}
+.blue {
+   color: #0079DA;
+}
+.eduButton {
+   color: var(--edu-button);
+}
+.error {
+    color: var(--red);
+}
+.oxfordBlue {
+   color: #002897;
+}
+.yaleBlue {
+   color: #004A86;
+}
+.newsTc {
+   color: var(--news-button-tc)
+}
+
+
+
+
+// Tablet
+@media (max-width: 1024px) {
+   .h1 {
+      font-size: 28px;
+   }
+
+   .h2 {
+      font-size: 26px;
+   }
+   .h3 {
+      font-size: 24px;
+   }//
+
+   .h4{
+      font-size: 20px;
+   }
+
+   .h5 { 
+      font-size: 18px;
+   }//
+
+   .h6 { 
+      font-size: 20px;
+   } //
+
+   .body1 { 
+      font-size: 14px;
+   }//16
+
+   .body2 { 
+      font-size: 12px;
+   }//
+
+   .body3 {
+      font-size: 10px;
+   }
+   .body4 {
+      font-size: 10px;
+   }
+}
+
+// Mobile
+@media (max-width: 767px) {
+   .h1 {
+      font-size: 24px;
+   }
+   
+   .h2 {
+      font-size: 22px;
+   }
+   .h3 {
+      font-size: 20px;
+   }//
+
+   .h5 { 
+      font-size: 17px;
+   }//
+
+   .h4 {
+      font-size: 18px;
+   }
+
+   .h6 {
+      font-size: 16px;
+   }
+
+   .body1 { 
+      font-size: 16px;
+   }//
+
+   .body2 {
+      font-size: 14px;
+   }//
+   .body3 {
+      font-size: 12px;
+   }
+   .body4 {
+      font-size: 10px;
+   }
+}

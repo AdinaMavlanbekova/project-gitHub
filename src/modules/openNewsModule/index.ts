@@ -1,0 +1,1 @@
+export { OpenNewsModule } from './OpenNewsModule';

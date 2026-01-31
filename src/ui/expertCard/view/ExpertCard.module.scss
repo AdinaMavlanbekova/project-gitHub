@@ -1,0 +1,80 @@
+.cardContent {
+    background-color: var(--gray2);
+    width: 608px;
+    height: 342px;
+    border-radius: 12px;
+    padding: 35px 25px;
+    position: relative;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+    @media (max-width: 1024px) {
+        width: 314px;
+        height: 353px;
+        padding: 25px 10px;
+    }
+    @media (max-width: 767px) {
+        width: 327px;
+    }
+
+    .personalInfo {
+        display: flex;
+        flex-direction: column;
+
+        .name {
+            height: 131px;
+            width: 315px;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 20px;
+            margin-left: 170px;
+            align-items: center;
+            transform: translateX(53px); 
+            text-align: center;
+        }
+
+        @media (max-width: 1024px) {
+            .name{
+                width: 170px;
+                height: 80px;
+                margin-left: 58px;
+                gap: 1px;
+                flex-direction: row;
+                overflow-y: auto;
+            }
+        }
+
+        .text {
+            height: 132px;
+            overflow-y: auto;
+
+            @media (max-width: 1024px) {
+                height: 196px;
+            }
+        }
+    }
+
+    .image {
+        position: absolute;
+        width: 200px;
+        height: 240px;
+        overflow: hidden;
+        border-radius: 12px;
+        top: -74px;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        @media (max-width: 1024px) {
+            width: 100px;
+            height: 131px;
+            top: -31px;
+            border-radius: 6px;
+        }
+    }
+
+}

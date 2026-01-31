@@ -1,0 +1,1 @@
+export { OpenProjectModule } from './view/OpenProjectModule';

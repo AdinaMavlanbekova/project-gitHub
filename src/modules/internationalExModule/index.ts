@@ -1,0 +1,1 @@
+export { InternationalExModule } from './view/InternationalExModule';

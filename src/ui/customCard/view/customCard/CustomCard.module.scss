@@ -1,0 +1,83 @@
+.custom_card {
+  width: 400px;
+  // height: 504px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--light-gray4);
+  border-radius: 20px;
+
+  .inWrapper{
+    width: 400px;
+    height: 246px;
+    overflow: hidden;
+    border-radius: 20px;
+    img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover;
+    display: block;
+  }
+  }
+  .textContent {
+    padding: 20px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    flex: 1;
+
+  }
+  .content {
+    margin-top: 4px;
+    flex-grow: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; 
+    -webkit-box-orient: vertical;
+  }
+
+  .footer {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .buttonWrapper {
+    display: inline-block;
+  }
+
+  .dualButton,
+  .joinButton {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.2s ease;
+  }
+
+  .dualButton {
+    background-color: #6c63ff;
+
+    &:hover,
+    &:focus {
+      background-color: #4c47d3;
+    }
+  }
+
+  .joinButton {
+    background-color: rgba(29, 29, 31, 0.7);
+
+    &:hover,
+    &:focus {
+      background-color: rgba(29, 29, 31, 0.9);
+    }
+  }
+}

@@ -1,0 +1,121 @@
+.customInput {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 16px;
+
+  .inputWithIcon {
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+
+    input {
+      width: 444px;
+      height: 50px;
+      border-radius: 12px;
+      border: 1px solid var(--black);
+
+      @media (max-width: 1024px) {
+        width: 427px;
+        height: 42px;
+      }
+      @media (max-width: 767px) {
+        width: 278px;
+      }
+
+      &:hover {
+        border-color: var(--hover-blue);
+        background-color: transparent;
+        transition: 0.3s ease;
+      }
+
+      &:focus {
+        border-color: var(--focused-blue);
+        background-color: transparent;
+        transition: 0.3s ease;
+      }
+    }
+
+    svg {
+      position: absolute;
+      pointer-events: none;
+      right: 14px;
+      left: auto;
+    }
+     &.leftIcon {
+      svg {
+        left: 12px;
+        right: auto;
+        width: 21px;
+      }
+
+      input {
+        padding-left: 40px;
+        border: 1px solid var(--light-gray4);
+        background-color: var(--light-gray4);
+        outline: none;
+
+          &:hover {
+            border-color: var(--hover-blue);
+            background-color: transparent;
+            transition: 0.3s ease;
+          }
+
+          &:focus {
+            border-color: var(--focused-blue);
+            background-color: transparent;
+            transition: 0.3s ease;
+          }
+      }
+      .clearButton {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 24px;
+        height: 24px;
+        border: 0;
+        background: transparent;
+        border-radius: 6px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+
+        svg {
+          width: 15px;
+            path {
+              transition: fill 0.3s ease;
+            }
+        }
+        &:hover {
+            svg {
+            transform: scale(1.2);
+            }
+
+            svg path {
+            fill: var(--hover-blue);
+            }
+        }
+        &:active {
+            svg path {
+            fill: var(----pressed-blue);
+            }
+        }
+      }
+    }
+  }
+
+  .iconButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    align-self: flex-start;
+  }
+
+  .errorMessage {
+    color: red;
+    margin-top: 4px;
+  }
+}

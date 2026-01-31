@@ -1,0 +1,25 @@
+.searchInput{
+  position: relative;
+  margin-bottom: 40px;
+ 
+  svg {
+    width: 27px !important;
+    height: 27px !important;
+    margin-left: 20px !important;
+  }
+    
+  input {
+    width: 100% !important;
+    border-radius: 20px !important;
+    padding: 0 80px !important;
+    font-size: 22px;
+  }
+  .button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 145px;
+    border-radius: 20px;
+  }
+}

@@ -1,0 +1,1 @@
+export { SubmitForm } from './view/SubmitForm';

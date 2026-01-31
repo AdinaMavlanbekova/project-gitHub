@@ -1,0 +1,46 @@
+.education {
+  margin: 28px 0 60px;
+  text-align: center;
+}
+
+.cardEdu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  
+  .cardContent {
+    display: flex;
+    flex-direction: column;
+    height: 269px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: color-mix(in srgb, var(--news-border-blue) 30%, transparent);
+    padding: 40px 35px 22px 35px;
+
+    .title {
+      margin-bottom: 20px;
+    }
+    .description {
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    }
+    .button {
+      margin-right: 110px;
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      justify-content: end;
+      color: var(--edu-button);
+
+      .arrows {
+        font-size: 18px;
+        margin-top: 2px;
+      } 
+    }
+  }
+}

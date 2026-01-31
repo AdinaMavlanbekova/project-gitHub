@@ -1,0 +1,1 @@
+export { OpenNews } from './view/OpenNews';

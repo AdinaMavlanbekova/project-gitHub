@@ -1,0 +1,72 @@
+.langSelector {
+  position: relative;
+
+  .currentLangButton {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 29px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    user-select: none;
+
+    &:hover,
+    &:focus {
+      background-color: white;
+      outline: none;
+    }
+  }
+
+  
+
+  .flag {
+    line-height: 1;
+  }
+
+  .langMenu {
+    position: absolute;
+    top: 100%;
+    left: 3px;
+    margin-top: 6px;
+    background: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    z-index: 1100;
+    list-style: none;
+
+    animation: dropdownFadeIn .18s ease;
+    transition: transform .2s ease;
+
+    li {
+      width: 100%;
+    }
+
+    .langOption {
+      background: transparent;
+      border: none;
+      width: 100%;
+      padding: 5px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+
+      &:hover,
+      &:focus {
+        background-color: #f0f0f0;
+        outline: none;
+      }
+      svg {
+        width: 13px;
+      }
+    }
+  }
+}
+@keyframes dropdownFadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,45 @@
+.bgc {
+
+  .title {
+      margin-bottom: 40px;
+      text-align: start;
+
+      @media (max-width: 1024px) {
+        margin-bottom: 20px;
+      }
+    }
+
+  .newsContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+    .newsCards {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+    }
+
+    @media (max-width: 1024px) {
+      height: 384px;
+      display: flex;
+      justify-content: start;
+      align-items: start;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; 
+      scrollbar-width: none; 
+      -ms-overflow-style: none; 
+
+      &::-webkit-scrollbar {
+        display: none; 
+      }
+    }
+
+    @media (max-width: 767px) {
+      justify-content: center;
+    }
+  }
+}

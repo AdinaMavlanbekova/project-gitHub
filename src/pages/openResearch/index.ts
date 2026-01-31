@@ -1,0 +1,1 @@
+export { OpenResearch } from './view/OpenResearch';

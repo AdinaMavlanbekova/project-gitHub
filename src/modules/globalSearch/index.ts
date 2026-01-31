@@ -1,0 +1,1 @@
+export { GlobalSearchModule } from './view/GlobalSearch';

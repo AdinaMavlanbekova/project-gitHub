@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "main": "Home",
+    "aboutUs": "About the Institute",
+    "news": "News",
+    "projects": "Projects",
+    "education": "Education",
+    "experts": "Experts",
+    "research": "Research",
+    "ourResearch": "Our research",
+    "foreignResearch": "Foreign research",
+    "nationalEx": "National experts",
+    "internationalEx": "International experts"
+  },
+  "btn": {
+    "leaveReq": "Leave a request",
+    "more": "Read more",
+    "goTo": "Go to",
+    "allNews": "All news",
+    "toMain": "Return to home page",
+    "download": "Download"
+  },
+  "general": {
+    "none": "Nothing found"
+  },
+  "footer": {
+    "future": "A future without corruption is possible. Every honest action brings us closer to a just society.",
+    "navigation": "Navigation",
+    "kyrg": "Kyrgyzstan",
+    "contacts": "Contacts"
+  },
+  "input": {
+    "searchName": "Search by name",
+    "search": "Search",
+    "name": "Full name",
+    "app": "Your request"
+  },
+  "bread": {
+  "ariaLabel": "Breadcrumbs",
+  "home": "Home",
+  "about": "About",
+  "education": "Education",
+  "masters": "Master’s Program",
+  "openEdu": "Education",
+  "projects": "Projects",
+  "nationalExperts": "National Experts",
+  "internationalExperts": "International Experts",
+  "ourResearch": "Our Research",
+  "foreignResearch": "Foreign Research",
+  "news": "News",
+  "openNews": "News",
+  "openProject": "Project",
+  "openResearch": "Research",
+  "globalSearch": "Global Search",
+  "item": "Item",
+  "itemWithId": "{{parent}} #{{id}}"
+},
+  "modalSub": {
+    "nameEr": "Enter your full name",
+    "numEr": "Enter phone number",
+    "erNum": "Invalid phone format",
+    "orgEr": "Fill in the field",
+    "title": "Leave a request",
+    "subTitle": "Want to contribute to the fight against corruption? Leave a request — together we can do more!",
+    "ok": "Sent"
+  },
+  "hero": {
+    "news": "News and Events",
+    "keydir": "Key Directions",
+    "partners": "Partners",
+    "mission": "Our mission",
+    "team": "Our team",
+    "about": "About Us"
+  },
+  "openMasters": {
+    "masters": "Master's program"
+  }
+}

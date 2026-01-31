@@ -1,0 +1,51 @@
+.pageContent {
+  padding-top: 60px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;  
+
+  .title {
+    text-align: center;
+  }
+
+  .search {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 40px;
+    }
+  }
+
+  .buttonContent {
+    margin-bottom: 177px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 80px;
+    }
+    @media (max-width: 767px) {
+      margin-bottom: 60px;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  .cardContent {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 114px;
+    margin-bottom: 40px;
+
+    @media (max-width: 1024px) {
+      row-gap: 40px;
+      margin-bottom: 40px;
+    }
+  }
+}
+

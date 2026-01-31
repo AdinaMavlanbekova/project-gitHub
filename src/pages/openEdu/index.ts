@@ -1,0 +1,1 @@
+export { OpenEdu } from './view/OpenEdu';

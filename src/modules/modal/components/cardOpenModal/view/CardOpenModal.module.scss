@@ -1,0 +1,55 @@
+.cardOpenContainer {
+  padding: 41px 46px;
+  height: 522px;
+  width: 1126px;
+
+  .cardOpenContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 56px;
+   .image {
+      width: 364px;
+      height: 439px;
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    .info {
+      display: flex;
+      flex-direction: column;
+      text-align: start;
+      width: 613px;
+      gap: 17px;
+    }
+  }
+
+  @media (max-width: 1200px) {
+    width: 700px;
+  }
+  @media (max-width: 767px) {
+    width: 300px;
+    padding: 50px 15px;
+    .cardOpenContent {
+      flex-direction: column-reverse;
+      justify-content: center;
+      gap: 20px;
+
+      .image {
+        display: none;
+      }
+      .info {
+        width: 100%;
+        height: 100%;
+        overflow-y: auto;
+      }
+    }
+  }
+}
+
+
+

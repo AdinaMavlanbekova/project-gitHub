@@ -1,0 +1,55 @@
+@use './resetStyles.scss';
+
+@use '@assets/fonts/Nunito/nunito.scss' as *;
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #fff;
+  overflow-x: hidden;
+  font-family: 'Nunito', serif;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+input{
+  outline: none;
+  &:hover {
+    border-color: var(--hover-blue);
+  }
+   &:focus {
+    border-color: var(--focused-blue);
+  }
+  &:invalid {
+    border-color: red;
+  }
+}
+
+button {
+    &:hover {
+    transform: scale(1.05);
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.no-scroll {
+  @media (max-width: 767px) {
+    overflow: hidden;
+    height: 100vh;
+  }
+}
+
+hr {
+    border: none;
+    height: 0.5px;
+    background-color: #807F7F;
+    margin: 0px 0;
+}

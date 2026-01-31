@@ -1,0 +1,90 @@
+.heroContent {
+    position: relative;
+
+    .heroImage {
+        width: 100%;
+        height: 544px;
+        overflow: hidden;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (max-width: 1024px) {
+            height: 380px;
+        }
+        @media (max-width: 767px) {
+            height: 463px;
+        }
+    }
+
+    .innerContent {
+        position: absolute;
+        top: 141px;
+        width: 564px;
+        height: 250px;
+        background-color: rgba(0, 0, 0, 0.6);
+        border-radius: 6px;
+        padding: 30px 28px;
+
+        .heroTitle {
+             display: -webkit-box;
+            -webkit-line-clamp: 2; 
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 10px;
+            width: 100%;
+            word-wrap: break-word;
+        }
+        .heroDesc {
+             display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 15px;
+            width: 100%;
+            word-wrap: break-word;
+        }
+        .buttonGroup {
+            display: flex;
+            gap: 10px;
+        }
+
+        @media (max-width: 1024px) {
+            width: 433px;
+            height: 192px;
+            padding: 22px 21px;
+            top: 75px;
+            .heroTitle {
+                margin-bottom: 7px;
+            }
+            .heroDesc {
+                margin-bottom: 21px;
+            }
+        }
+        @media (max-width: 767px) {
+            margin: 0 auto;
+            width: 312px;
+            height: 204px;
+            padding: 23px 15px;
+            top: 151px;
+            left: 0;
+            right: 0;
+
+            .heroTitle {
+                margin-bottom: 8px;
+            }
+            .heroDesc {
+                margin-bottom: 10px;
+                -webkit-line-clamp: 3;
+            }
+            .buttonGroup {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    }
+}

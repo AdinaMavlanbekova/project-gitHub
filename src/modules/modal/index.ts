@@ -1,0 +1,1 @@
+export { AllModal } from './allModal/view/AllModal';
